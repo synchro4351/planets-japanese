@@ -65,6 +65,11 @@ Factorio 本体の `data/*/locale/ja` に合わせています。迷ったら本
 | Oratl / Ozuno / Engola / Keirus / Calidus | オラトル / オズノ / エンゴラ / ケイルス / カリダス | VoidProcessing-Updated, IndustrialAscension, planet_prismaris |
 | Legendary / Mythic（品質） | レジェンド / ミシック | 公式訳に合わせる |
 | Shattered planet | 砕け散った惑星（公式訳） | 共通 |
+| Gliate / Gliatine | グリアテ / グリアチン（旧 Branbalite の改名） | panglia_planet |
+| Embryo forge | 胚の鍛造炉 | panglia_planet |
+| Accelerix / Fulgurite | アクセレリクス / 閃電岩 | IndustrialAscension |
+| Nature's bounty（Foliax の廃材の改名） | 自然の恵み | foliax |
+| Normal / Uncommon / Rare / Epic（品質） | ノーマル / アンコモン / レア / エピック | 公式訳 |
 
 ## 書き方のルール
 
