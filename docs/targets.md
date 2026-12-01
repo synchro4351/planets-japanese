@@ -174,9 +174,10 @@ dea-dia-system-beomyo、metal-and-stars-beomyo、alchemy-khemiaFixed は、Any_J
 対象MODの更新で増えたキー（約335）を訳し、英語の文が変わったキー（約175）を訳し直しました。
 Vesta（skewer_planet_vesta）と Cubium は Any_Japanise_Pack が訳していますが、そこに無いキーだけこのMODで足しています。
 
-0.6.0 では新しく次のMODも訳しました（kry-planet-mods-lite 1.1.4 で任意依存に入った Better Asteroid Belt と、その前提MOD）。
+0.6.0 では新しく次のMODも訳しました（kry-planet-mods-lite で任意依存に入った Better Asteroid Belt と Orbital Catapult、その前提MOD。前提の powered-machine には文字列がありません）。
 
 | MOD | 版 | キー数 |
 |---|---|---|
 | kry-asteroid-belt | 1.0.16 | 50 |
 | Better_Starmap_Background | 2.4.2 | 10 |
+| orbital-cannon | 0.15.1 | 24 |
