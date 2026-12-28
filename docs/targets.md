@@ -1,5 +1,7 @@
 # 翻訳対象一覧
 
+追加予定の Subterranio と調査中の候補は[惑星・地下世界の調査](planet-survey.md)にまとめています。
+
 kry-all-planet-mods 1.1.5 と kry-planet-mods-lite 1.1.3 の必須依存を、前提MODまでたどった一覧です。
 `python3 tools/coverage.py <modフォルダ> kry-all-planet-mods kry-planet-mods-lite` で作っています（2026-10-20時点、各MODの手元の最新版）。
 
