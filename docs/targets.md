@@ -181,3 +181,35 @@ Vesta（skewer_planet_vesta）と Cubium は Any_Japanise_Pack が訳してい�
 | kry-asteroid-belt | 1.0.16 | 50 |
 | Better_Starmap_Background | 2.4.2 | 10 |
 | orbital-cannon | 0.15.1 | 24 |
+
+## 0.7 系の追加分（2026-12-28）
+
+独立した探索先で固有の資源や研究、敵への対処が必要になる地下世界も対象にしました。
+
+| MOD | 確認した版 | 追加キー数 |
+|---|---|---:|
+| [aquilu](https://mods.factorio.com/mod/aquilu) | 1.5.0 | 92 |
+| [arrakis](https://mods.factorio.com/mod/arrakis) | 0.3.77 | 126 |
+| [canus](https://mods.factorio.com/mod/canus) | 0.3.0 | 72 |
+| [cryonix](https://mods.factorio.com/mod/cryonix) | 1.0.0 | 196 |
+| [naufulglebunusilo-21](https://mods.factorio.com/mod/naufulglebunusilo-21) | 2.0.1 | 54 |
+| [Naughty_List](https://mods.factorio.com/mod/Naughty_List) | 2.1.1 | 136 |
+| [planet-krios](https://mods.factorio.com/mod/planet-krios) | 0.4.0 | 327 |
+| [planet-mars-prime](https://mods.factorio.com/mod/planet-mars-prime) | 0.4.0 | 32 |
+| [pyraxis](https://mods.factorio.com/mod/pyraxis) | 1.0.4 | 205 |
+| [shattered-reach](https://mods.factorio.com/mod/shattered-reach) | 1.1.4 | 131 |
+| [subterrania](https://mods.factorio.com/mod/subterrania) | 0.9.56 | 677 |
+| [subterranio-base](https://mods.factorio.com/mod/subterranio-base) | 1.0.2 | 42 |
+| [subterranio-fulgora](https://mods.factorio.com/mod/subterranio-fulgora) | 1.0.5 | 106 |
+| [subterranio-gleba](https://mods.factorio.com/mod/subterranio-gleba) | 1.0.4 | 49 |
+| [subterranio-nauvis](https://mods.factorio.com/mod/subterranio-nauvis) | 1.0.3 | 30 |
+| [subterranio-vulcanus](https://mods.factorio.com/mod/subterranio-vulcanus) | 1.0.4 | 64 |
+
+[Subterranio](https://mods.factorio.com/mod/subterranio) は共通基盤と惑星別の4本にゲーム内の訳を収録しています。一括導入用MODの汎用キーは他のMODと重なるため除外しました。[Subterrania](https://mods.factorio.com/mod/subterrania) は別のMODです。
+
+### 調査メモ
+
+- [Planet Janus](https://mods.factorio.com/mod/planet-janus) 0.1.1 は本体に全144キーの日本語訳がありました。
+- [Factorio 3D](https://mods.factorio.com/mod/3D-Factorio) は地下洞窟と軌道ステーションがありますが、主な機能は工場の階層化と階層間輸送のため保留しました。
+- [Waxo & Magneta](https://mods.factorio.com/mod/wax-o) は2人向けの Duo Stars が前提のため、単独追加できる惑星とは分けて継続調査します。
+- The Naughty List は通常プレイ用のロケールを対象とし、専用シナリオのロケールは除外しています。

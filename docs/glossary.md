@@ -77,3 +77,9 @@ Factorio 本体の `data/*/locale/ja` に合わせています。迷ったら本
 - 英語が空の値は空のまま
 - 実績名などの遊びのある文は意訳してよい
 - 文は「です・ます」、名前は体言止め
+
+## 0.7 系の惑星と地下世界
+
+- Aquilu はアクィル、Aquilo はアクィロ。Arrakis はアラキス、Canus はカヌス、Krios はクリオス、Mars Prime はマーズ・プライム。
+- Pyraxis はパイラクシス、Cryonix はクライオニクス、Yule はユール、Shattered Reach はシャッタード・リーチ。
+- Subterrania の Freight Elevator は貨物エレベーター、Riser はライザー、Vein Crawler は鉱脈クローラー。Subterranio の Mineshaft は立坑。

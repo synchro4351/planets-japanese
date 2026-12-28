@@ -1,4 +1,11 @@
 ---------------------------------------------------------------------------------------------------
+Version: 0.7.0
+Date: 2026-12-28
+  Features:
+    - 地下世界を追加する Subterrania と Subterranio、惑星・彗星を追加する Arrakis、Canus、Krios、Mars Prime、Aquilu、Cryonix、Pyraxis、Shattered Reach、The Naughty List、Naufulglebunusilo の日本語訳を追加した（計2339キー）
+  Changes:
+    - Rabbasca 地下のワープや自動化の説明を更新し、Bellicos and Aegis、Castra Prime、Maraxsis、Crucible の説明を修正した
+---------------------------------------------------------------------------------------------------
 Version: 0.6.0
 Date: 2026-11-30
   Features:
